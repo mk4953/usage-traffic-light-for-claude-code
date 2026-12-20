@@ -1,0 +1,59 @@
+{
+  "name": "usage-status-for-claude-code",
+  "displayName": "Usage Traffic Light for Claude Code",
+  "description": "Shows how much of your Claude Code plan limits you have used, in the status bar.",
+  "version": "0.1.3",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1A1F4B",
+    "theme": "dark"
+  },
+  "publisher": "MevltK",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mk4953/usage-traffic-light-for-claude-code.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "claude",
+    "claude code",
+    "usage",
+    "limits",
+    "status bar"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "claudeUsageStatus.refresh",
+        "title": "Refresh Usage",
+        "category": "Claude Usage"
+      }
+    ],
+    "configuration": {
+      "title": "Claude Usage Status",
+      "properties": {
+        "claudeUsageStatus.claudePath": {
+          "type": "string",
+          "default": "",
+          "scope": "machine",
+          "description": "Full path to the Claude Code program. Leave empty to find it automatically."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node --test test/usageParser.test.js"
+  }
+}
