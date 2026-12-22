@@ -2,13 +2,14 @@
   "name": "usage-status-for-claude-code",
   "displayName": "Usage Traffic Light for Claude Code",
   "description": "Shows how much of your Claude Code plan limits you have used, in the status bar.",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "icon": "images/icon.png",
   "galleryBanner": {
     "color": "#7A2E14",
     "theme": "dark"
   },
   "publisher": "MevltK",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/mk4953/usage-traffic-light-for-claude-code.git"

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- Added the MIT license
+
 ## 0.1.4
 
 - New orange icon and a bigger status bar in the demo
